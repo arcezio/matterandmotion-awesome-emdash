@@ -57,6 +57,7 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 - [Deployment & Hosting](#deployment--hosting)
   - [Deployment Guides](#deployment-guides)
   - [Docker & Self-Hosting](#docker--self-hosting)
+  - [Managed Hosting](#managed-hosting)
 - [Migrating to EmDash](#migrating-to-emdash)
   - [Migration Guides](#migration-guides)
   - [Migration & Import Tools](#migration--import-tools)
@@ -791,6 +792,12 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-docker (mariandenys)](https://github.com/mariandenys/emdash-docker) - Minimal Docker Compose setup that spins up a full local EmDash blog in three commands. *Pre-1.0 · Inactive*
 - [emdash-docker (rubengmez)](https://github.com/rubengmez/emdash-docker) - Multi-architecture OCI images automatically rebuilt against upstream EmDash releases.
 - [emdash-panel](https://github.com/bitdoze/emdash-panel) - Open-source (MIT) single-VPS hosting panel for EmDash with multi-site management, HTTPS, backups, metrics, and deployments.
+
+### Managed Hosting
+
+*Have someone else run the site.*
+
+- [Hyphio](https://hyphio.com) - Managed EmDash hosting on Cloudflare with a dashboard for domains, backups, plugins and a weekly broken link check. *Paid*
 
 ---
 

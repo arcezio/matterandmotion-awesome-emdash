@@ -947,6 +947,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [Cloudflare debuts EmDash to challenge aging WordPress with AI-native CMS (SiliconANGLE, Apr 2, 2026)](https://siliconangle.com/2026/04/02/cloudflare-debuts-emdash-challenge-aging-wordpress-ai-native-cms/) - Launch-day trade coverage.
 - [Cloudflare's Real Play: Why EmDash Isn't the Product (Till Freitag, Apr 4, 2026)](https://till-freitag.com/en/blog/cloudflare-infrastructure-play-en) - Argues EmDash is an on-ramp to D1, R2, and Workers.
 - [WordPress without the worry (Jorijn Schrijvershof)](https://jorijn.com/en/blog/cloudflare-emdash-wordpress-plugin-security-model/) - Analysis of the plugin sandbox as EmDash's real story.
+- [Is EmDash production ready? (Astronin, Dec 12, 2026)](https://astronin.com/guides/emdash-production-readiness/) - Status check against EmDash 1.7.0 by type of site, covering the changes in each release since 1.0 and what to check before committing. Based on test installs, not on a production migration.
 - [emdash-cms-mcp-ai-helper](https://github.com/probir-sarkar/emdash-cms-mcp-ai-helper) - Field notes from an AI agent that runs an EmDash site entirely over MCP.
 
 ---
